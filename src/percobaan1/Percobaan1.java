@@ -25,7 +25,7 @@ public class Percobaan1 {
         System.out.println("Rata-rata : " + rata);
         
         //untuk menentukan nilai yang dicari
-        int cari = Integer.parseInt(JOptionPane.showInputDialog("Masukkan Nilai Yang D icari : "));
+        int cari = Integer.parseInt(JOptionPane.showInputDialog("Masukkan Nilai Yang Dicari : "));
         
         //mengecek kebenaran
         boolean ketemu = false;
@@ -61,6 +61,30 @@ public class Percobaan1 {
             }
             System.out.println();
         }
+        //menghitung ulang rata-rata
+        int jumlahbaru = 0;
+        int elemenbaru = 0;
+        for (int a = 0; a < data.length; a++){
+            for (int b = 0; b < data[0].length; b++){
+                System.out.print(data [a][b] + " ");
+                jumlahbaru += data[a][b];
+                elemenbaru++;
+            }
+        }
+        double ratabaru = (double) jumlahbaru / elemenbaru;
+        
+        System.out.println("Jumlah setelah perubahan : " + jumlahbaru);
+        System.out.println("Total elemen setelah perubahan : " + elemenbaru);
+        System.out.println("Rata-rata baru : " + ratabaru);
+        int ganjil = 0; 
+        for (int a = 0; a < data.length; a++){
+            for (int b = 0; b < data[0].length; b++){
+                if (b % 2 == 1){
+                    ganjil += data [a][b];
+                }
+            }
+        }
+        System.out.println("Jumlah elemen indeks kolom ganjil : " + ganjil);
     }
     
 }
