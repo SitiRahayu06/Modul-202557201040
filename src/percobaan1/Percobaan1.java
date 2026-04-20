@@ -1,5 +1,5 @@
 package percobaan1;
-
+import javax.swing.JOptionPane;
 public class Percobaan1 {
     public static void main(String[] args) {
         // TODO code application logic here
@@ -23,6 +23,22 @@ public class Percobaan1 {
         System.out.println("Jumlah semua elemen : " + jumlah);
         System.out.println("Total elemen : " + elemen);
         System.out.println("Rata-rata : " + rata);
+        
+        //untuk menentukan nilai yang dicari
+        int cari = Integer.parseInt(JOptionPane.showInputDialog("Masukkan Nilai Yang D icari : "));
+        
+        //mengecek kebenaran
+        boolean ketemu = false;
+        String posisi = ""; 
+        //tampilkan semua indeks
+        for (int a = 0; a < data.length; a++){
+            for (int b = 0; b < data[0].length; b++){
+                if (data[a][b] == cari){
+                    ketemu = true;
+                    posisi += " [" + a + ", " + b + "] ";  
+                }
+            }
+        }
     }
     
 }
