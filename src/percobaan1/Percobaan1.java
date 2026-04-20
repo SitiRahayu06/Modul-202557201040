@@ -17,6 +17,12 @@ public class Percobaan1 {
             }
             System.out.println(); 
         }
+        //mencari jumlah, elemen, dan rata-rata
+        double rata;
+        rata = (double) jumlah / elemen;
+        System.out.println("Jumlah semua elemen : " + jumlah);
+        System.out.println("Total elemen : " + elemen);
+        System.out.println("Rata-rata : " + rata);
     }
     
 }
