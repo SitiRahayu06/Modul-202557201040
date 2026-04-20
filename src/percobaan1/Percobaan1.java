@@ -1,0 +1,23 @@
+package percobaan1;
+
+public class Percobaan1 {
+    public static void main(String[] args) {
+        // TODO code application logic here
+        //mendeklarasikan variabel
+        int data [][] = {{4, 6, 4, 2, 8, 4, 2, 10}, {4, 6, 4, 2, 8, 4, 2, 10}};
+        int jumlah = 0;
+        int elemen = 0;
+        
+        System.out.println("=== DATA ARRAY ===");
+        for (int a = 0; a < data.length; a++){
+            for (int b = 0; b < data[0].length; b++){
+                System.out.print(data[a][b] + " ");
+                jumlah += data[a][b];
+                elemen++;
+            }
+            System.out.println(); 
+        }
+    }
+    
+}
+ 
