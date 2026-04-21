@@ -3,7 +3,7 @@ public class Percobaan2 {
     public static void main(String[] args){
         String data[][] = {{"ABDUL", "085646668991", "Kediri"}, {"KUSNO", "085646668992", "Trenggalek"}, {"PONIRIN", "085646668999", "Bojonegoro"}};
         //menampilkan judul tabel
-        System.out.println("NAMA       ALAMAT       TELEPON");
+        System.out.println("NAMA        ALAMAT        TELEPON");
         System.out.println("-------------------------------------");
         //perulangan untuk membaca setiap baris pada array data
         for (int a = 0; a < data.length; a++){
@@ -14,7 +14,7 @@ public class Percobaan2 {
             //menampilkan nama dan spasi
             System.out.print(nama);
             for (int i = nama.length(); i < 10; i++){
-                System.out.print(" ");
+                System.out.print (" ");
             }
             //menampilkan alamat dan spasi
             System.out.print(alamat);
@@ -22,7 +22,7 @@ public class Percobaan2 {
                 System.out.print(" ");
             }
             //menampilkan no.telepon
-            System.out.print(telp);
+            System.out.println (telp);
         }
     }
     
