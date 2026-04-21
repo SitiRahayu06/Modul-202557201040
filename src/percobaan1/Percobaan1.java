@@ -1,4 +1,4 @@
-package percobaan1;
+ package percobaan1;
 import javax.swing.JOptionPane;
 public class Percobaan1 {
     public static void main(String[] args) {
@@ -17,6 +17,16 @@ public class Percobaan1 {
             }
             System.out.println(); 
         }
+        //jumlah elemen indeks ganjil
+        int ganjill = 0; 
+        for (int a = 0; a < data.length; a++){
+            for (int b = 0; b < data[0].length; b++){
+                if (b % 2 == 1){
+                    ganjill += data [a][b];
+                }
+            }
+        }
+        System.out.println("Jumlah elemen indeks kolom ganjil : " + ganjill);
         //mencari jumlah, elemen, dan rata-rata
         double rata;
         rata = (double) jumlah / elemen;
@@ -76,16 +86,18 @@ public class Percobaan1 {
         System.out.println("Jumlah setelah perubahan : " + jumlahbaru);
         System.out.println("Total elemen setelah perubahan : " + elemenbaru);
         System.out.println("Rata-rata baru : " + ratabaru);
-        int ganjil = 0; 
+        
+        //jumlah elemen ganjil
+        int ganjil = 0;
         for (int a = 0; a < data.length; a++){
             for (int b = 0; b < data[0].length; b++){
                 if (b % 2 == 1){
-                    ganjil += data [a][b];
+                    ganjil += data[a][b];
                 }
             }
         }
-        System.out.println("Jumlah elemen indeks kolom ganjil : " + ganjil);
+        System.out.println("Jumlah elemen dengan indeks kolom ganjil : " + ganjil);
     }
-    
+  
 }
  
