@@ -11,6 +11,11 @@ public class Percobaan2 {
             String alamat = data[a][2];       //menyimpan alamat
             String telp = data[a][1];         //menyimpan nomor telepon
             
+            //menampilkan nama dan spasi
+            System.out.print(nama);
+            for (int i = nama.length(); i < 10; i++){
+                System.out.print(" ");
+            }
             
         }
     }
